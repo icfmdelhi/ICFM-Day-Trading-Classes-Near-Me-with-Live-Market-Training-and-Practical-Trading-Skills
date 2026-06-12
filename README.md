@@ -1,0 +1,2 @@
+# ICFM-Day-Trading-Classes-Near-Me-with-Live-Market-Training-and-Practical-Trading-Skills
+ICFM Day Trading Training is designed to help aspiring traders develop the skills needed to trade confidently in fast moving market conditions. Through the program, students understand the behaviour of intraday markets, how trading opportunities are formed and the decision-making approach of professional traders during market hours.
